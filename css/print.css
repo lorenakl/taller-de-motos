@@ -1,0 +1,79 @@
+/* ============================================================================
+   MotoTorque — Print Styles (Commercial Invoices & Reports)
+   ============================================================================ */
+
+@media print {
+  @page {
+    margin: 12mm;
+    size: auto;
+  }
+
+  html, body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    height: auto !important;
+  }
+
+  /* When printing a modal invoice, hide everything else cleanly */
+  body.printing-invoice .auth-screen,
+  body.printing-invoice .app-shell,
+  body.printing-invoice .toast-container,
+  body.printing-invoice .modal-header,
+  body.printing-invoice .modal-footer,
+  body.printing-invoice .no-print {
+    display: none !important;
+  }
+
+  body.printing-invoice .modal-backdrop {
+    position: static !important;
+    background: none !important;
+    backdrop-filter: none !important;
+    padding: 0 !important;
+    display: block !important;
+  }
+
+  body.printing-invoice .modal-dialog {
+    max-width: none !important;
+    max-height: none !important;
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+  }
+
+  body.printing-invoice .modal-body {
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  body.printing-invoice .invoice-sheet {
+    border: none !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+  }
+
+  /* Normal page print (e.g. Reports) */
+  .sidebar,
+  .topbar,
+  .toast-container,
+  .sidebar-backdrop,
+  .no-print,
+  .view-header-actions,
+  .pagination-bar {
+    display: none !important;
+  }
+
+  .main-wrapper {
+    margin-left: 0 !important;
+  }
+
+  .main-content {
+    padding: 0 !important;
+    max-width: none !important;
+  }
+
+  .card {
+    box-shadow: none !important;
+    border-color: #D1D5DB !important;
+    break-inside: avoid;
+  }
+}
