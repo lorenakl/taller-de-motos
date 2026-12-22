@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MotoTorque — Sistema de Gestión para Taller de Motos y Repuestos</title>
+  <meta name="description" content="Prototipo administrativo interactivo para taller de motocicletas, venta de repuestos, órdenes de servicio, POS, inventario, caja y reportes." />
+
+  <!-- Optional Google Fonts (graceful system fallback when offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets (relative paths for file:// & GitHub Pages) -->
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/layout.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/modules.css" />
+  <link rel="stylesheet" href="./css/print.css" />
+</head>
+<body>
+  <!-- Root containers mounted dynamically by JS -->
+  <div id="auth-root"></div>
+  <div id="app-root" class="hidden"></div>
+  <div id="modal-root"></div>
+  <div id="confirm-root"></div>
+  <div id="toast-root" class="toast-container" aria-live="polite"></div>
+
+  <!-- Core Scripts (no ES modules so opening index.html directly via file:// works smoothly) -->
+  <script src="./js/icons.js" defer></script>
+  <script src="./js/utils.js" defer></script>
+  <script src="./js/seed.js" defer></script>
+  <script src="./js/store.js" defer></script>
+  <script src="./js/charts.js" defer></script>
+  <script src="./js/ui.js" defer></script>
+  <script src="./js/auth.js" defer></script>
+
+  <!-- Application Router & Shell (registers Moto.app before views register themselves) -->
+  <script src="./js/app.js" defer></script>
+
+  <!-- Feature Modules -->
+  <script src="./js/views/dashboard.js" defer></script>
+  <script src="./js/views/inventory.js" defer></script>
+  <script src="./js/views/pos.js" defer></script>
+  <script src="./js/views/services.js" defer></script>
+  <script src="./js/views/clients.js" defer></script>
+  <script src="./js/views/suppliers.js" defer></script>
+  <script src="./js/views/purchases.js" defer></script>
+  <script src="./js/views/cash.js" defer></script>
+  <script src="./js/views/expenses.js" defer></script>
+  <script src="./js/views/receipts.js" defer></script>
+  <script src="./js/views/reports.js" defer></script>
+  <script src="./js/views/settings.js" defer></script>
+</body>
+</html>
